@@ -24,10 +24,11 @@ the licence text.
 
 The assemblies keep Microsoft's names (System.Workflow.ComponentModel, System.Workflow.Runtime,
 System.Workflow.Activities), version (4.0.0.0) and public key, so that code compiled against them, and workflow state
-persisted by .NET Framework, binds without changes. They are delay signed with that public key, as webForCore's
+persisted by .NET Framework, binds without changes. They are public signed with that public key, as webForCore's
 assemblies with Microsoft's identities are (`keys/35MSSharedLib1024.snk` holds only the public key, token
 31bf3856ad364e35); they aren't signed by Microsoft, and workflowForCore isn't affiliated with or endorsed by Microsoft.
-.NET doesn't check strong-name signatures, so delay-signed assemblies load as they are.
+.NET doesn't check strong-name signatures, so they load as they are; .NET Framework loads public-signed assemblies in
+full trust too, without strong-name verification skipped (`sn -Vr`).
 
 ## Telemetry
 

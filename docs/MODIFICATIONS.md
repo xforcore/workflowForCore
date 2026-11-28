@@ -25,7 +25,7 @@ what had to change; [LIFT.md](LIFT.md) says what is compiled and what isn't.
    their old paths: `src/Shared` (compiled into each assembly) and each assembly's `workflowForCore/` folder.
 4. **Every file is traceable:** the submodule pins the fork's commit, and the fork's history goes back to upstream's.
 5. **Identity is kept.** The assemblies keep Microsoft's names, version 4.0.0.0 and public key (token
-   31bf3856ad364e35), delay signed with `keys/35MSSharedLib1024.snk` (the public key only), as webForCore's
+   31bf3856ad364e35), public signed with `keys/35MSSharedLib1024.snk` (the public key only), as webForCore's
    assemblies with Microsoft's identities are. CI compares them with .NET Framework 4.8's reference assemblies and,
    on Windows, its GAC (`tools/ci/check_assembly_identities.cs`).
 6. **.NET Framework 4.8 is the reference.** Where WF3 on .NET would behave differently from .NET Framework 4.8, a
