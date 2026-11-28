@@ -18,7 +18,7 @@
     <!-- workflowForCore's own assembly: not Microsoft's identity (src/Directory.Build.props), and its own files. -->
     <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
     <SignAssembly>false</SignAssembly>
-    <DelaySign>false</DelaySign>
+    <PublicSign>false</PublicSign>
     <AssemblyVersion>$(Version.Split('-')[0]).0</AssemblyVersion>
     <FileVersion>$(AssemblyVersion)</FileVersion>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
